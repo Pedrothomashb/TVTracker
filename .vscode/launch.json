@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "tvtracker.Main",
+            "projectName": "TVTracker_VSCode_be496e0e"
+        },
+        {
+            "type": "java",
+            "name": "TV Tracker",
+            "request": "launch",
+            "mainClass": "tvtracker.Main",
+            "projectName": "TVTracker",
+            "args": "",
+            "console": "integratedTerminal"
+        }
+    ]
+}

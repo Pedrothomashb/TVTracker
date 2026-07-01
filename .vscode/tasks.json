@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar TVTracker",
+            "type": "shell",
+            "command": "javac",
+            "args": [
+                "-d", "bin",
+                "-sourcepath", "src",
+                "src/tvtracker/Main.java"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": "$javac"
+        },
+        {
+            "label": "Gerar JAR",
+            "type": "shell",
+            "command": "jar",
+            "args": [
+                "cfm", "TVTracker.jar", "MANIFEST.MF", "-C", "bin", "."
+            ],
+            "dependsOn": "Compilar TVTracker",
+            "group": "build"
+        }
+    ]
+}
